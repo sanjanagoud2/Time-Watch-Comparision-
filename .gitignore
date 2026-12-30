@@ -6,3 +6,18 @@ __pycache__/
 venv/
 .env
 .env.*
+
+# Local attendance / salary data (keep out of the public repo)
+*.xlsx
+*.xlsm
+*.xls
+*.pdf
+Daily Trackers/
+May Time Watch/
+June Time Watch/
+may magadh/
+may Naini/
+may pakur/
+may Talaipally/
+MoM*.md
+All Sites Comparision Summary*.xlsx
